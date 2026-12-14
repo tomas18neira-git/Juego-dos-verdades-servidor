@@ -10,6 +10,8 @@ app.get('/', (_req, res) => {
   res.status(200).send('Dos verdades y una mentira · servidor de conexión activo.');
 });
 app.get('/health', (_req, res) => {
+  res.set('Access-Control-Allow-Origin', '*');
+  res.set('Cache-Control', 'no-store');
   res.status(200).json({ ok: true, service: 'peerjs-signaling' });
 });
 
