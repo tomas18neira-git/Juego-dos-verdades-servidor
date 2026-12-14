@@ -88,6 +88,7 @@ En `index.html` se debe configurar el dominio correspondiente al servidor de Ren
 
 Desarrollar una aplicación web interactiva que permita conectar personas mediante una experiencia de juego sencilla, dinámica y accesible desde cualquier dispositivo.
 
+https://dos-verdades-una-mentira.netlify.app/
 ---
 
 **Desarrollado por Raúl Tomás Neira Pérez** 🥷
