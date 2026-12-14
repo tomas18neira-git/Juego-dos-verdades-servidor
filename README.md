@@ -3,8 +3,6 @@
 **Un juego multijugador para compartir, descubrir y poner a prueba cuánto conoces a tus amigos.**
 
 
-Estudiante de Técnico Auxiliar en Desarrollo de Software y Apps.
-
 ## 📌 Descripción del proyecto
 
 Este proyecto consiste en un juego web multijugador en el que los participantes comparten tres afirmaciones: dos son verdaderas y una es mentira.
@@ -92,4 +90,5 @@ Desarrollar una aplicación web interactiva que permita conectar personas median
 
 ---
 
-**Desarrollado por Raúl Tomás Neira Pérez**  🥷 
+**Desarrollado por Raúl Tomás Neira Pérez** 🥷
+Técnico Auxiliar en Desarrollo de Software y Apps.
